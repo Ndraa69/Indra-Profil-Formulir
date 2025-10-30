@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Mahasiswa</title>
+    <link rel="stylesheet" href="../CSS/Formulir.css">
+</head>
+<body>
+
+    <h1>Formulir Pendaftaran Mahasiswa</h1>
+    <hr>
+
+    /* TABEL BIODATA */
+    <h2>Biodata Mahasiswa</h2>
+    <form action="#" method="post">
+        <table>
+            <tr>
+                <th><label for="nama">Nama</label></th>
+                <td><input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required></td>
+            </tr>
+            <tr>
+                <th><label for="nim">NIM</label></th>
+                <td><input type="text" id="nim" name="nim" placeholder="Masukkan NIM" required></td>
+            </tr>
+            <tr>
+                <th><label for="jurusan">Jurusan</label></th>
+                <td>
+                    <select id="jurusan" name="jurusan">
+                        <option value="">-- Pilih Jurusan --</option>
+                        <option value="TI">Teknik Informatika</option>
+                        <option value="SI">Sistem Informasi</option>
+                        <option value="DKV">Desain Komunikasi Visual</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <th><label for="email">Email</label></th>
+                <td><input type="email" id="email" name="email" placeholder="contoh@email.com" required></td>
+            </tr>
+        </table>
+
+        <!-- LIST -->
+        <h2>Mata Kuliah Favorit</h2>
+        <ol>
+            <li>Pemrograman Web</li>
+            <li>Basis Data</li>
+            <li>Kecerdasan Buatan</li>
+        </ol>
+
+        <h2>Hobi</h2>
+        <ul>
+            <li>Membaca</li>
+            <li>Bermain Game</li>
+            <li>Menonton Film</li>
+        </ul>
+
+        <!-- FORMULIR PENDAFTARAN LANJUTAN -->
+        <h2>Formulir Tambahan</h2>
+
+        <label for="password">Kata Sandi:</label>
+        <input type="password" id="password" name="password" required>
+
+        <label>Jenis Kelamin:</label>
+        <div class="radio-group">
+            <input type="radio" id="pria" name="gender" value="Pria">
+            <label for="pria">Pria</label>
+            <input type="radio" id="wanita" name="gender" value="Wanita">
+            <label for="wanita">Wanita</label>
+        </div>
+
+        <label>Hobi:</label>
+        <div class="checkbox-group">
+            <input type="checkbox" id="membaca" name="hobi" value="Membaca">
+            <label for="membaca">Membaca</label>
+            <input type="checkbox" id="musik" name="hobi" value="Musik">
+            <label for="musik">Mendengarkan Musik</label>
+            <input type="checkbox" id="olahraga" name="hobi" value="Olahraga">
+            <label for="olahraga">Olahraga</label>
+        </div>
+
+        <button type="submit">Kirim Pendaftaran</button>
+    </form>
+
+    <!-- MULTIMEDIA -->
+    <h2>Video Tentang Teknologi/Web Development</h2>
+    <div class="video-container">
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/Yc0TNDaEEr8" 
+            title="YouTube video tentang web development" 
+            frameborder="0" allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- LINK KEMBALI -->
+    <p class="back-link"><a href="/HTML/profile.html">Kembali ke Halaman Profil</a></p>
+
+</body>
+</html>
